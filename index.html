@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de développeuse web passionnée - 2ème année universitaire">
+    <meta name="keywords" content="développeuse web, portfolio, HTML, CSS, JavaScript, Bootstrap">
+    <meta name="author" content="Votre Nom">
+    
+    <title>Portfolio - Développeuse Web</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-code me-2"></i>DevPortfolio
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link px-3 fw-medium" href="#home">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 fw-medium" href="#about">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 fw-medium" href="#projects">Projets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 fw-medium" href="#skills">Compétences</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 fw-medium" href="#education">Formation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 fw-medium" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a class="btn btn-primary btn-sm w-100 w-lg-auto shadow-sm" href="#" download>
+                            <i class="fas fa-download me-1"></i>CV
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6 col-12">
+                    <div class="hero-content text-center text-lg-start">
+                        <h1 class="display-4 fw-bold mb-3">
+                            Développeuse Web <span class="text-primary">Passionnée</span>
+                        </h1>
+                        <p class="lead mb-4">
+                            Étudiante en 2ème année d'informatique, je transforme mes idées en applications web créatives et fonctionnelles.
+                        </p>
+                        <div class="typing-text mb-4">
+                            <span class="text-muted">Je maîtrise : </span>
+                            <span id="typing" class="text-primary fw-semibold"></span>
+                        </div>
+                        <div class="hero-buttons d-flex flex-column flex-md-row gap-2 gap-md-3 justify-content-center justify-content-lg-start">
+                            <a href="#projects" class="btn btn-primary btn-lg">
+                                <i class="fas fa-eye me-2"></i>Voir mes projets
+                            </a>
+                            <a href="#contact" class="btn btn-outline-primary btn-lg">
+                                <i class="fas fa-envelope me-2"></i>Me contacter
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="hero-image text-center">
+                        <div class="avatar-container">
+                            <div class="avatar">
+                                <img src="profil.jpg" alt="Photo de profil" class="profile-image">
+                            </div>
+                            <div class="floating-elements">
+                                <div class="floating-icon" style="--delay: 0s">
+                                    <i class="fab fa-html5 text-danger"></i>
+                                </div>
+                                <div class="floating-icon" style="--delay: 1s">
+                                    <i class="fab fa-css3-alt text-primary"></i>
+                                </div>
+                                <div class="floating-icon" style="--delay: 2s">
+                                    <i class="fab fa-js-square text-warning"></i>
+                                </div>
+                                <div class="floating-icon" style="--delay: 3s">
+                                    <i class="fab fa-bootstrap text-info"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">À propos de moi</h2>
+                    <div class="section-divider"></div>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-12 mb-4">
+                    <div class="about-content text-center text-lg-start">
+                        <h3 class="mb-4">Passionnée par le développement web</h3>
+                        <p class="lead mb-4">
+                            En tant qu'étudiante en 2ème année d'informatique, je découvre chaque jour de nouvelles façons de créer des expériences web exceptionnelles. Mon parcours académique m'a permis de développer une solide base technique tout en cultivant ma créativité.
+                        </p>
+                        <p class="mb-4">
+                            Je suis particulièrement attirée par l'aspect créatif du développement frontend et j'aime transformer des maquettes en interfaces interactives et responsives. Mon objectif est de continuer à apprendre et à évoluer dans ce domaine passionnant.
+                        </p>
+                        <div class="about-stats row text-center">
+                            <div class="col-4 col-6 col-12 mb-3">
+                                <div class="stat-item">
+                                    <h4 class="text-primary fw-bold">10+</h4>
+                                    <p class="text-muted">Projets réalisés</p>
+                                </div>
+                            </div>
+                            <div class="col-4 col-6 col-12 mb-3">
+                                <div class="stat-item">
+                                    <h4 class="text-primary fw-bold">6+</h4>
+                                    <p class="text-muted">Technologies maîtrisées</p>
+                                </div>
+                            </div>
+                            <div class="col-4 col-6 col-12 mb-3">
+                                <div class="stat-item">
+                                    <h4 class="text-primary fw-bold">2</h4>
+                                    <p class="text-muted">Années d'expérience</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="skills-preview">
+                        <h4 class="mb-4">Mes compétences principales</h4>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>HTML5 & CSS3</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>JavaScript</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Bootstrap</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Git & GitHub</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Figma</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Mes Projets</h2>
+                    <div class="section-divider"></div>
+                    <p class="lead">Découvrez mes réalisations les plus récentes</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-laptop-code fa-3x text-primary"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>Site Vitrine E-commerce</h5>
+                            <p>Interface moderne pour une boutique en ligne avec panier d'achat et système de filtres.</p>
+                            <div class="project-tech mb-3">
+                                <span class="badge bg-primary">HTML5</span>
+                                <span class="badge bg-info">CSS3</span>
+                                <span class="badge bg-warning">JavaScript</span>
+                                <span class="badge bg-secondary">Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="fab fa-github me-1"></i>Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="fas fa-external-link-alt me-1"></i>Démo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-calculator fa-3x text-success"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>Calculatrice Avancée</h5>
+                            <p>Calculatrice avec interface moderne, fonctions scientifiques et historique des calculs.</p>
+                            <div class="project-tech mb-3">
+                                <span class="badge bg-primary">HTML5</span>
+                                <span class="badge bg-info">CSS3</span>
+                                <span class="badge bg-warning">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="fab fa-github me-1"></i>Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="fas fa-external-link-alt me-1"></i>Démo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-gamepad fa-3x text-danger"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>Jeu Memory</h5>
+                            <p>Jeu de mémoire interactif avec animations, système de score et niveaux de difficulté.</p>
+                            <div class="project-tech mb-3">
+                                <span class="badge bg-primary">HTML5</span>
+                                <span class="badge bg-info">CSS3</span>
+                                <span class="badge bg-warning">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="fab fa-github me-1"></i>Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="fas fa-external-link-alt me-1"></i>Démo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-mobile-alt fa-3x text-info"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>Clone Interface Mobile</h5>
+                            <p>Reproduction d'une interface d'application mobile avec animations et interactions fluides.</p>
+                            <div class="project-tech mb-3">
+                                <span class="badge bg-primary">HTML5</span>
+                                <span class="badge bg-info">CSS3</span>
+                                <span class="badge bg-warning">JavaScript</span>
+                                <span class="badge bg-secondary">Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="fab fa-github me-1"></i>Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="fas fa-external-link-alt me-1"></i>Démo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-tasks fa-3x text-warning"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>Gestionnaire de Tâches</h5>
+                            <p>Application de gestion de tâches avec stockage local, catégories et notifications.</p>
+                            <div class="project-tech mb-3">
+                                <span class="badge bg-primary">HTML5</span>
+                                <span class="badge bg-info">CSS3</span>
+                                <span class="badge bg-warning">JavaScript</span>
+                                <span class="badge bg-secondary">LocalStorage</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="fab fa-github me-1"></i>Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="fas fa-external-link-alt me-1"></i>Démo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-weather-sunny fa-3x text-warning"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h5>Widget Météo</h5>
+                            <p>Widget météo avec API, géolocalisation et prévisions sur 5 jours avec animations.</p>
+                            <div class="project-tech mb-3">
+                                <span class="badge bg-primary">HTML5</span>
+                                <span class="badge bg-info">CSS3</span>
+                                <span class="badge bg-warning">JavaScript</span>
+                                <span class="badge bg-success">API REST</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="fab fa-github me-1"></i>Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="fas fa-external-link-alt me-1"></i>Démo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Mes Compétences</h2>
+                    <div class="section-divider"></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12 mb-4">
+                    <div class="skill-category">
+                        <h4 class="text-center mb-4">
+                            <i class="fas fa-palette text-primary me-2"></i>Frontend
+                        </h4>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <i class="fab fa-html5 text-danger"></i>
+                                <span>HTML5</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-css3-alt text-primary"></i>
+                                <span>CSS3</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-js-square text-warning"></i>
+                                <span>JavaScript</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-bootstrap text-info"></i>
+                                <span>Bootstrap</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 mb-4">
+                    <div class="skill-category">
+                        <h4 class="text-center mb-4">
+                            <i class="fas fa-server text-success me-2"></i>Backend
+                        </h4>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <i class="fab fa-node-js text-success"></i>
+                                <span>Node.js</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-database text-info"></i>
+                                <span>SQL</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-php text-primary"></i>
+                                <span>PHP</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 mb-4">
+                    <div class="skill-category">
+                        <h4 class="text-center mb-4">
+                            <i class="fas fa-tools text-secondary me-2"></i>Outils
+                        </h4>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <i class="fab fa-git-alt text-danger"></i>
+                                <span>Git</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-github text-dark"></i>
+                                <span>GitHub</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-figma text-purple"></i>
+                                <span>Figma</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-vscode text-blue"></i>
+                                <span>VS Code</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 mb-4">
+                    <div class="skill-category">
+                        <h4 class="text-center mb-4">
+                            <i class="fas fa-users text-info me-2"></i>Soft Skills
+                        </h4>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <i class="fas fa-handshake text-success"></i>
+                                <span>Travail d'équipe</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-lightbulb text-warning"></i>
+                                <span>Créativité</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-clock text-primary"></i>
+                                <span>Gestion du temps</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-graduation-cap text-info"></i>
+                                <span>Apprentissage rapide</span>
+                                <div class="skill-level">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Formation & Expérience</h2>
+                    <div class="section-divider"></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-12 mb-4">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h5>Licence Informatique - 2ème année</h5>
+                                <p class="text-muted">2023 - En cours</p>
+                                <p>Formation en développement web, bases de données, algorithmes et structures de données.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h5>Baccalauréat Scientifique</h5>
+                                <p class="text-muted">2022</p>
+                                <p>Spécialité Mathématiques et Sciences de l'Informatique</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h5>Certification freeCodeCamp</h5>
+                                <p class="text-muted">2023</p>
+                                <p>Responsive Web Design et JavaScript Algorithms and Data Structures</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="achievements">
+                        <h4 class="mb-4">Projets Académiques Notables</h4>
+                        <div class="achievement-item mb-3">
+                            <div class="achievement-icon">
+                                <i class="fas fa-trophy text-warning"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h6>Projet de fin d'année - Site E-commerce</h6>
+                                <p>Développement complet d'une plateforme de vente en ligne avec gestion des utilisateurs et des produits.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item mb-3">
+                            <div class="achievement-icon">
+                                <i class="fas fa-medal text-primary"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h6>Hackathon Universitaire</h6>
+                                <p>Participation à un hackathon de 48h sur le thème de l'innovation numérique.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item mb-3">
+                            <div class="achievement-icon">
+                                <i class="fas fa-certificate text-success"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h6>Projet Personnel - Portfolio</h6>
+                                <p>Création de ce portfolio pour présenter mes compétences et projets de manière professionnelle.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Contactez-moi</h2>
+                    <div class="section-divider"></div>
+                    <p class="lead">N'hésitez pas à me contacter pour discuter de projets ou opportunités</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 col-md-10 col-sm-12 mx-auto">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 col-sm-12 mb-3">
+                                    <label for="name" class="form-label">Nom complet *</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 col-sm-12 mb-3">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Sujet *</label>
+                                <input type="text" class="form-control" id="subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Envoyer le message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="contact-info text-center">
+                        <div class="row">
+                            <div class="col-md-4 col-sm-12 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                                    <h5>Email</h5>
+                                    <p>bemyaalfrede@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-12 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                                    <h5>Localisation</h5>
+                                    <p>BANGANGTE, CAMEROUN</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-12 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                                    <h5>Téléphone</h5>
+                                    <p>+273 690 75 86 34/ 678 55 18 28</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-12 text-center">
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github fa-2x"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin fa-2x"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter fa-2x"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram fa-2x"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container text-center">
+            <p>&copy; 2024 Portfolio Développeuse Web. Tous droits réservés.</p>
+            <p>Fait avec <i class="fas fa-heart text-danger"></i> et beaucoup de café <i class="fas fa-coffee text-warning"></i></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+    
